@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emisi CO₂ Indonesia dan ASEAN</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Emisi CO₂ Indonesia dan ASEAN</h1>
+    <p>Emisi dari bahan bakar fosil dan industri, 1990–2025. Tidak termasuk perubahan penggunaan lahan seperti deforestasi.</p>
+  </header>
+
+  <main>
+    <div class="filter">
+      <label for="negara">Negara</label>
+      <select id="negara"></select>
+    </div>
+
+    <div class="baris">
+      <section id="tren">
+        <h2>Tren emisi <span class="nama-negara">Indonesia</span> per sumber</h2>
+        <p>Klik nama sumber untuk menyembunyikan atau menampilkan garisnya.</p>
+        <div class="kanvas"><canvas id="chartTren" role="img" aria-label="Line chart emisi CO2 per sumber, 1990 sampai 2025"></canvas></div>
+      </section>
+
+      <section id="komposisi">
+        <h2>Komposisi emisi <span class="nama-negara">Indonesia</span>, 2025</h2>
+        <p>Lainnya = produksi semen dan pembakaran gas suar.</p>
+        <div class="kanvas"><canvas id="chartKomposisi" role="img" aria-label="Doughnut chart komposisi emisi CO2 tahun 2025"></canvas></div>
+      </section>
+    </div>
+
+    <section id="perkapita">
+      <h2>Emisi per orang di negara ASEAN, 2025</h2>
+      <p>Total emisi Indonesia terbesar di ASEAN, tetapi emisi per orangnya di urutan ketujuh.</p>
+      <div class="kanvas tinggi"><canvas id="chartPerKapita" role="img" aria-label="Bar chart emisi CO2 per orang di 11 negara ASEAN tahun 2025"></canvas></div>
+    </section>
+  </main>
+
+  <footer>
+    Sumber data:
+    <a href="https://ourworldindata.org/co2-and-greenhouse-gas-emissions">Our World in Data, CO₂ and Greenhouse Gas Emissions</a>
+    (<a href="https://github.com/owid/co2-data">github.com/owid/co2-data</a>), berbasis Global Carbon Budget 2026. Lisensi CC BY 4.0.
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
