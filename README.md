@@ -2,7 +2,7 @@
 
 > Dashboard emisi CO₂ dari bahan bakar fosil dan industri di Indonesia dan negara ASEAN, dengan data dari Our World in Data.
 
-🌐 Demo: https://[ISI-URL].vercel.app
+🌐 Demo: https://dashboard-emisi-co2.vercel.app/
 
 ## Isi Dashboard
 
@@ -17,9 +17,6 @@
 - Nama dataset: CO₂ and Greenhouse Gas Emissions, Our World in Data (berbasis Global Carbon Budget 2026)
 - URL sumber: https://github.com/owid/co2-data
 
-## Cara Jalankan di Lokal
-
-Buka `index.html` langsung di browser (atau pakai Live Server di VS Code). Perlu koneksi internet karena Chart.js dimuat dari CDN.
 
 ## Teknologi
 
@@ -29,8 +26,8 @@ Buka `index.html` langsung di browser (atau pakai Live Server di VS Code). Perlu
 
 ## Anggota
 
-- [Nama 1] ([NIM])
-- [Nama 2] ([NIM])
-- [Nama 3] ([NIM])
-- [Nama 4] ([NIM])
-- [Nama 5] ([NIM])
+- Luthfi Iriawan Fadhilah (103012300164)
+- Muhamad Rizky Kurniawan (103012300067)
+- Fazari Razka Davira (103012300317)
+- Muhammad Rafif Taufiq R (103012300318)
+- Ali Mohammad Arsyad (103012300405)
